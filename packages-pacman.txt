@@ -3,8 +3,10 @@ adw-gtk-theme
 amd-ucode
 android-tools
 android-udev
+audacity
 base
 base-devel
+bind
 bluetui
 bluez
 bluez-utils
@@ -14,8 +16,11 @@ btrfs-progs
 calc
 chromium
 cryptsetup
+cups
+cups-pdf
 ddcutil
 discord
+dnsmasq
 efibootmgr
 fd
 fzf
@@ -43,6 +48,7 @@ kitty
 lazygit
 libadwaita
 libreoffice-fresh
+libvirt
 linux
 linux-firmware
 lmms
@@ -51,6 +57,7 @@ man-db
 man-pages
 mariadb
 maven
+moonlight-qt
 mpv
 mysql-workbench
 nano
@@ -64,8 +71,11 @@ obs-studio
 obsidian
 playerctl
 plymouth
+polkit-gnome
 prismlauncher
 pulsemixer
+qbittorrent
+qemu-full
 ripgrep
 rsync
 scrcpy
@@ -76,12 +86,14 @@ sshpass
 steam
 sudo
 swaybg
+system-config-printer
 tailscale
 ttf-dejavu
 ttf-jetbrains-mono-nerd
 ttf-liberation
 unzip
 vim
+virt-manager
 waybar
 wev
 wine

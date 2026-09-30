@@ -1,0 +1,16 @@
+#!/bin/bash
+
+DIR="/home/gwillyn/git"
+
+project=$(find "$DIR" -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort | gum choose --header "Select a project")
+
+[[ -z "$project" ]] && exit 0
+
+kitty --detach --directory "$DIR/$project" nvim .
+
+setsid -f eclipse >/dev/null 2>&1 &
+disown
+
+sleep 1
+
+exit 0

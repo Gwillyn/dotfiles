@@ -17,6 +17,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("swaybg -i ~/Documents/Zocs/backgrounds/wall.png -m fill")
 	hl.exec_cmd("gsettings set org.gnome.desktop.interface color-scheme prefer-dark")
 	hl.exec_cmd("toggle-touchpad")
+	hl.exec_once("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
 end)
 
 -- Main settings
@@ -64,5 +65,6 @@ hl.config({
 
 	cursor = {
 		no_warps = true,
+		no_hardware_cursors = true,
 	},
 })

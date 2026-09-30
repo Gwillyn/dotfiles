@@ -82,8 +82,9 @@ play() {
     1: PlayAll
     2: Shuffle
     3: Randomizer
-    4: File Manager
+    4: Pics
     5: Delete
+    6: File Manager
     """
   else
     printf """
@@ -115,11 +116,16 @@ play() {
     start
     ;;
   4)
-    kitty -e yazi "$HOME/Documents/Zocs/$file_name" >/dev/null 2>&1 &
+    mpv pics/ >/tmp/mpv-food.log 2>&1
     start
     ;;
+
   5)
     delete_food
+    start
+    ;;
+  6)
+    kitty -e yazi "$HOME/Documents/Zocs/$file_name" >/dev/null 2>&1 &
     start
     ;;
 

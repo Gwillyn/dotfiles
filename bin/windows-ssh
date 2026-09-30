@@ -1,0 +1,15 @@
+#!/bin/bash
+
+sudo systemctl start tailscaled
+sudo tailscale up
+tailscale status
+
+ssh gwill@100.117.157.104
+
+read -p "would you like to quit tailscale [y/N]: " input
+if [[ "$input" == "y" ]]; then
+  sudo tailscale down
+  sudo systemctl stop tailscaled
+else
+  echo "Tailscale will remain open..."
+fi
