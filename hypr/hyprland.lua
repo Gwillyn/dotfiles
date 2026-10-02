@@ -17,8 +17,16 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("swaybg -i ~/Documents/Zocs/backgrounds/wall.png -m fill")
 	hl.exec_cmd("gsettings set org.gnome.desktop.interface color-scheme prefer-dark")
 	hl.exec_cmd("toggle-touchpad")
-	hl.exec_once("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
 end)
+
+-- Suppress maximize
+local suppressMaximizeRule = hl.window_rule({
+	-- Ignore maximize requests from all apps. You'll probably like this.
+	name = "suppress-maximize-events",
+	match = { class = ".*" },
+
+	suppress_event = "maximize",
+})
 
 -- Main settings
 hl.config({

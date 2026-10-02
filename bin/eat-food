@@ -85,6 +85,7 @@ play() {
     4: Pics
     5: Delete
     6: File Manager
+    9: G
     """
   else
     printf """
@@ -116,7 +117,7 @@ play() {
     start
     ;;
   4)
-    mpv pics/ >/tmp/mpv-food.log 2>&1
+    mpv --shuffle pics/ >/tmp/mpv-food.log 2>&1
     start
     ;;
 
@@ -127,6 +128,15 @@ play() {
   6)
     kitty -e yazi "$HOME/Documents/Zocs/$file_name" >/dev/null 2>&1 &
     start
+    ;;
+  9)
+    for i in {1..5}; do
+      setsid -f mpv --loop-file=inf --shuffle . \
+        </dev/null >/dev/null 2>&1 &
+    done
+    sleep 0.1
+    exit 0
+
     ;;
 
   *)
