@@ -73,6 +73,7 @@ playerctl
 plymouth
 polkit-gnome
 prismlauncher
+protontricks
 pulsemixer
 qbittorrent
 qemu-full

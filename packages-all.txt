@@ -7,6 +7,7 @@ android-udev
 audacity
 base
 base-devel
+bedrock-on-linux-bin
 bind
 bluetui
 bluez
@@ -62,13 +63,12 @@ man-db
 man-pages
 mariadb
 maven
-mcpelauncher-linux
-mcpelauncher-ui
 minecraft-launcher
 moonlight-qt
 mpv
 mysql-workbench
 nano
+nbtexplorer
 neovim
 network-manager-applet
 networkmanager
@@ -81,6 +81,7 @@ playerctl
 plymouth
 polkit-gnome
 prismlauncher
+protontricks
 protonup-git
 pulsemixer
 python-tkcalendar
@@ -103,8 +104,10 @@ tofi
 ttf-dejavu
 ttf-jetbrains-mono-nerd
 ttf-liberation
+unrpa
 unzip
 vim
+vintagestory
 virt-manager
 walker-bin
 waybar
@@ -122,7 +125,6 @@ xdg-desktop-portal
 xdg-desktop-portal-hyprland
 xdg-user-dirs
 yay
-yay-debug
 yazi-nightly-bin
 zathura
 zathura-pdf-mupdf

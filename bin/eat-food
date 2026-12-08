@@ -131,7 +131,7 @@ play() {
     ;;
   9)
     for i in {1..5}; do
-      setsid -f mpv --loop-file=inf --shuffle . \
+      setsid -f mpv --mute=yes --loop-file=inf --shuffle . \
         </dev/null >/dev/null 2>&1 &
     done
     sleep 0.1
